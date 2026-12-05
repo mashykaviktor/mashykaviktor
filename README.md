@@ -29,6 +29,11 @@ A personal engineering project exploring repository-aware AI agents,
 MCP workflows, evaluation, multi-agent review and deterministic
 engineering safeguards.
 
+<p>
+  <img src="https://raw.githubusercontent.com/mashykaviktor/dev-digest-pro/main/docs/screenshots/01-pull-requests.png" width="410" alt="DevDigest pull request list with AI review scores" />
+  <img src="https://raw.githubusercontent.com/mashykaviktor/dev-digest-pro/main/docs/screenshots/03-multi-agent-review.png" width="410" alt="DevDigest multi-agent review timeline" />
+</p>
+
 > Personal / educational capstone project — not presented as commercial
 > production experience.
 
