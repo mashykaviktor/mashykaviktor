@@ -14,6 +14,7 @@ API integration, testing, CI/CD, and AI-assisted software engineering.
 ## Core strengths
 
 - React, React Native, TypeScript
+- Mobile architecture, cross-platform design systems, native gestures and animations
 - Next.js and modern frontend architecture
 - REST, GraphQL and real-time systems
 - Testing, CI/CD and engineering quality
@@ -22,6 +23,26 @@ API integration, testing, CI/CD, and AI-assisted software engineering.
 - MCP, repository intelligence and evaluation workflows
 
 ## Featured projects
+
+### [MAISON — Luxury Catalogue App](https://github.com/mashykaviktor/LuxuryCatalogueApp)
+
+An independent React Native portfolio project exploring premium mobile
+experiences, scalable frontend architecture, custom design systems,
+gesture-driven interactions, and persistent state.
+
+**Stack:** React Native, Expo, TypeScript, Tamagui, TanStack Query,
+Zustand, Reanimated, Zod.
+
+**Engineering highlights:** Custom light/dark design system, native
+gesture interactions, persisted query cache and wishlist, 138 automated
+tests, Maestro E2E and CI-enforced architecture boundaries.
+
+<p>
+  <img src="https://raw.githubusercontent.com/mashykaviktor/LuxuryCatalogueApp/main/docs/screenshots/02-catalogue-light.png" width="240" alt="MAISON catalogue screen, light theme" />
+  <img src="https://raw.githubusercontent.com/mashykaviktor/LuxuryCatalogueApp/main/docs/screenshots/05-product-detail-dark.png" width="240" alt="MAISON product detail screen, dark theme" />
+</p>
+
+[Watch the 53-second demo](https://github.com/mashykaviktor/LuxuryCatalogueApp/blob/main/docs/media/maison-demo.mp4)
 
 ### [DevDigest — AI Agentic Engineering Capstone](https://github.com/mashykaviktor/dev-digest-pro)
 
