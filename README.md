@@ -38,6 +38,7 @@ gesture interactions, persisted query cache and wishlist, 138 automated
 tests, Maestro E2E and CI-enforced architecture boundaries.
 
 <p>
+  <img src="https://raw.githubusercontent.com/mashykaviktor/LuxuryCatalogueApp/main/docs/media/maison-demo.gif" width="240" alt="MAISON app demo animation" />
   <img src="https://raw.githubusercontent.com/mashykaviktor/LuxuryCatalogueApp/main/docs/screenshots/02-catalogue-light.png" width="240" alt="MAISON catalogue screen, light theme" />
   <img src="https://raw.githubusercontent.com/mashykaviktor/LuxuryCatalogueApp/main/docs/screenshots/05-product-detail-dark.png" width="240" alt="MAISON product detail screen, dark theme" />
 </p>
